@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mainContainer">
+
+        <h1>TaskFlow Workspace</h1>
+        <p class="subtitle">Simple Team Task Management Dashboard</p>
+
+        <div class="dashboardSection">
+            <div class="dashboardCard">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="dashboardCard">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="dashboardCard">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+        </div>
+
+        <div class="projectSection">
+
+            <input type="text" id="projectTitle" placeholder="Enter Project Name">
+
+            <button onclick="createProjectArea()">
+                Create Project
+            </button>
+
+        </div>
+
+        <div class="taskSection">
+
+            <input type="text" id="taskTitle" placeholder="Enter Task Title">
+
+            <input type="text" id="memberInput" placeholder="Assign Team Member">
+
+            <input type="date" id="deadlineInput">
+
+            <select id="priorityInput">
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+            <button onclick="createWorkItem()">
+                Add Task
+            </button>
+
+        </div>
+
+        <div class="displayArea">
+
+            <div class="listBox">
+                <h2>Projects</h2>
+                <ul id="projectDisplay"></ul>
+            </div>
+
+            <div class="listBox">
+                <h2>Task Board</h2>
+                <div id="taskDisplay"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="app.js"></script>
+</body>
+</html>
